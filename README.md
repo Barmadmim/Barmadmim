@@ -1,3 +1,5 @@
+
+
 <h1 align="center">Hi 👋, I'm Bryan Andres Ramírez Márquez</h1>
 <h3 align="center">Improving the world, one commit at a time</h3>
 
@@ -28,7 +30,7 @@ When I'm not programming, you'll find me exploring new technology tools or learn
   <img src="https://img.shields.io/badge/Python-F7DF1E?style=for-the-badge&logo=Python" alt="Python">
 </p>
 
-## 🌐 Markup Languages ​​and Data Formats
+## 🌐 Markup Languages and Data Formats
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
